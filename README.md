@@ -1,4 +1,4 @@
-# AI Media Forensic Engine
+﻿# AI Media Forensic Engine
 
 Deterministic, provenance-first media integrity & forensic triage engine (benchmarked against the modular gateway architecture of **DeepSafe** and **DocForensics**).
 
@@ -8,3 +8,6 @@ Deterministic, provenance-first media integrity & forensic triage engine (benchm
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+> **Live Deployment:** [https://ai-media-forensic-engine.vercel.app](https://ai-media-forensic-engine.vercel.app)
+
